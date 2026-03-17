@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جدول خطة المحتوى - بريزنتيشن</title>
+    <!-- Reveal.js CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/moon.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        .reveal { font-family: 'Cairo', sans-serif; }
+        .reveal h1, .reveal h2, .reveal h3 { font-family: 'Cairo', sans-serif; text-transform: none; color: #fff; }
+        .reveal .slides section { text-align: right; direction: rtl; }
+        
+        /* Table Styles */
+        .reveal table {
+            font-size: 16px;
+            width: 100%;
+            border-collapse: collapse;
+            line-height: 1.5;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        .reveal table th {
+            background-color: rgba(255, 186, 0, 0.2);
+            color: #ffba00;
+            padding: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            font-size: 18px;
+        }
+        .reveal table td {
+            padding: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            vertical-align: top;
+            color: #eee;
+        }
+        .reveal table td:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        .reveal table td a {
+            color: #4dd0e1;
+            text-decoration: none;
+            border-bottom: 1px dashed #4dd0e1;
+            font-weight: bold;
+        }
+        .reveal table td a:hover {
+            color: #ffba00;
+            border-bottom-color: #ffba00;
+        }
+        .reveal table td ul {
+            margin: 0;
+            padding-right: 20px;
+            font-size: 15px;
+        }
+        .reveal table td ul li {
+            margin-bottom: 8px;
+        }
+        .highlight { color: #ffeb3b; font-weight: bold; }
+        .badge { display: inline-block; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; color: white; margin-bottom: 5px; }
+        .badge.static { background: linear-gradient(45deg, #e91e63, #ff4081); }
+        .badge.motion { background: linear-gradient(45deg, #2196f3, #00bcd4); }
+        .badge.carousel { background: linear-gradient(45deg, #4caf50, #8bc34a); }
+        
+        /* Custom Scrollbar */
+        .table-container {
+            width: 100%;
+            max-height: 65vh;
+            overflow-y: auto;
+            padding-left: 10px; /* For RTL scrollbar space */
+        }
+        .table-container::-webkit-scrollbar {
+            width: 8px;
+        }
+        .table-container::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 4px;
+        }
+        .table-container::-webkit-scrollbar-thumb {
+            background: #ffba00;
+            border-radius: 4px;
+        }
+        .table-container::-webkit-scrollbar-thumb:hover {
+            background: #dda200;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <section>
+                <h2 style="text-align: center; color: #ffba00; margin-bottom: 30px;">📅 جدول خطة محتوى عروض العيد</h2>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 12%;">التاريخ واليوم</th>
+                                <th style="width: 10%;">نوع المنشور</th>
+                                <th style="width: 13%;">فريق العمل</th>
+                                <th style="width: 8%;">المرجع</th>
+                                <th style="width: 25%;">التفاصيل المرئية / المشاهد</th>
+                                <th style="width: 32%;">النص (Caption) و Tone of Voice</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>الثلاثاء<br>17-11-2026</td>
+                                <td><span class="badge static">Static Post</span></td>
+                                <td>Mohammed Al-Badawy<br>(تصميم)<br><br>Ahmed Hegazy<br>(نشر)</td>
+                                <td><a href="https://pin.it/74NAVhnN4" target="_blank">رابط Pinterest</a></td>
+                                <td><center>-</center></td>
+                                <td>
+                                    <span class="highlight">Tone of Voice:</span><br>
+                                    شفت وش صاير؟ عروض العيد بالمصدر ما تتعوض<br>
+                                    لا تفوت الفرصة، اطلب عرضك الحين وطور أسطولك بأقل الأسعار.<br><br>
+                                    <span class="highlight">Caption:</span><br>
+                                    وش تنتظر؟ 👀<br>
+                                    عروض العيد ما تتعوض، وهذا وقتك الحقيقي إنك تطور أسطولك بأقل التكاليف وأعلى قيمة.. العروض محدودة ولفترة قصيرة، والفرصة قدامك الآن، فلا تضيعها.<br>
+                                    اطلب عرضك الحين وخلك من الأوائل اللي يستفيدون 🤩.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>الأربعاء<br>18-11-2026</td>
+                                <td><span class="badge motion">Motion Graphic</span></td>
+                                <td>Mohammed Abdou<br>(موشن)<br><br>Ahmed Hegazy<br>(نشر)</td>
+                                <td><a href="https://pin.it/5VB0nWxH3" target="_blank">رابط Pinterest</a></td>
+                                <td>
+                                    <span class="highlight">تفاصيل المشاهد:</span>
+                                    <ul>
+                                        <li><strong>المشهد 1 (عقل داخل قفص):</strong> لا تخلي الشركات تحبسك بخيارات محدودة.</li>
+                                        <li><strong>المشهد 2 (القفص يتكسر ونور):</strong> السوق أكبر، والخيارات أكثر مما تتوقع.</li>
+                                        <li><strong>المشهد 3 (مقارنة بتتحرك):</strong> ادخل الموقع وقارن بنفسك، كل التفاصيل قدامك.</li>
+                                        <li><strong>المشهد 4 (شخص يختار):</strong> لا تختار أي شي، خذ اللي يخدمك صح.</li>
+                                        <li><strong>المشهد 5 (أيقونات دعم):</strong> وإحنا معك خطوة بخطوة.</li>
+                                        <li><strong>المشهد 6 (شعار وزر):</strong> عندك سؤال؟ إحنا جاهزين لك.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <span class="highlight">Caption:</span><br>
+                                    لا تخلي أحد يحدد لك خياراتك؛ فكثير شركات تحاول تحصرك في كم خيار محدود... معنا، أنت اللي تتحكم: ادخل الموقع، قارن المواصفات، وشف الأسعار بنفسك بكل شفافية، اختار اللي يناسب شغلك مو اللي ينفرض عليك...<br>
+                                    ابدأ الحين، وخلك دايم صاحب القرار.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>السبت<br>21-11-2026</td>
+                                <td><span class="badge carousel">Carousel</span><br><small>(3 Slides)</small></td>
+                                <td>Mohammed Al-Badawy<br>(تصميم)<br><br>Ahmed Hegazy<br>(نشر)</td>
+                                <td><a href="https://pin.it/2q9kCLUon" target="_blank">رابط Pinterest</a></td>
+                                <td>
+                                    <span class="highlight">محتوى السلايدات:</span>
+                                    <ul>
+                                        <li><strong>السلايد 1:</strong> إلى متى بتأجل؟ العروض ما تنتظر أحد. الوقت قاعد يخلص، وأنت للحين ما قررت! الحق حرق الأسعار.</li>
+                                        <li><strong>السلايد 2 (شاشة لابتوب):</strong> في المصدر بتلاقي: أسعار ما تنقارن، جودة عالية، نوصل لك ونركب لك.</li>
+                                        <li><strong>السلايد 3 (ساعة توقف):</strong> يعني المصدر = راحة + سرعة + جودة. من التوصيل للتركيب، كل شيء عند بابك.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <span class="highlight">Caption:</span><br>
+                                    الوقت قاعد يخلص، والعروض القوية ما تستمر، فإذا ناوي تطور أسطولك أو تبدأ خطوة جديدة، فهذا وقتك الحقيقي.. حرق أسعار مباشر من المصدر يخليك توفر بشكل كبير بدون ما تأثر على الجودة.<br>
+                                    اطلب عرضك الحين وخلك دايم سابق غيرك بخطوة 😎.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>الأحد<br>22-11-2026</td>
+                                <td><span class="badge static">Static Post</span></td>
+                                <td>Mohammed Al-Badawy<br>(تصميم)<br><br>Ahmed Hegazy<br>(نشر)</td>
+                                <td><a href="https://pin.it/4AWn2UsLx" target="_blank">رابط Pinterest</a></td>
+                                <td><center>-</center></td>
+                                <td>
+                                    <span class="highlight">Tone of Voice:</span><br>
+                                    عيدية شركتك: أسطول<br>
+                                    مو كل عيدية تنصرف، فيه عيدية تشتغل.<br><br>
+                                    <span class="highlight">Caption:</span><br>
+                                    مو لازم عيديتكم تكون هدية وبس، خلها شيء يشتغل معك حتى بعد العيد...<br>
+                                    ونقدر نلحق نجهز لك قبل إجازة العيد ⏳.<br><br>
+                                    اكتب “عيدية” 📩<br>
+                                    وبنرسل لك نموذج طلب عرض سعر جاهز.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>الإثنين<br>23-11-2026</td>
+                                <td><span class="badge motion">Motion Graphic</span><br><small>(Collage)</small></td>
+                                <td>Mohammed Abdou<br>(موشن)<br><br>Ahmed Hegazy<br>(نشر)</td>
+                                <td><center>-</center></td>
+                                <td>
+                                    <span class="highlight">تفاصيل المشاهد:</span>
+                                    <ul>
+                                        <li><strong>المشهد 1 (خريطة السعودية):</strong> العيد قرب، خل تجهيز أسطولك بدون لفة.. من الرياض لين عندك، كل شيء يجيك حتى التركيب.</li>
+                                        <li><strong>المشهد 2 (أداة المقارنة):</strong> قارن واختر اللي يناسبك، وإحنا نكمل الباقي.</li>
+                                        <li><strong>المشهد 3 (زر الواتساب):</strong> أرسل كلمة “توصيل”، خذ التفاصيل وخلك جاهز قبل العيد.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <span class="highlight">Caption:</span><br>
+                                    العيد قرب، ليش تتعب نفسك بالتجهيز؟ خل كل شيء يتم وأنت مرتاح من التوصيل لين بابك إلى التركيب في موقعك.<br>
+                                    وفر وقتك وجهدك، وخلك مركز على شغلك، وإحنا نهتم بالباقي<br>
+                                    اكتب “توصيل” الحين 📩<br>
+                                    ونرسل لك كل التفاصيل + رابط المقارنة.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            rtl: true,
+            width: 1400, // Wide format to fit the table better
+            height: 900,
+            margin: 0.05,
+            transition: 'fade',
+            controls: true,
+            progress: true,
+            center: true
+        });
+    </script>
+</body>
+</html>
